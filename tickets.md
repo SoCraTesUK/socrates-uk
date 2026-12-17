@@ -26,11 +26,11 @@ The ticket includes the booked room for a single person, breakfast, lunch and di
 
 We do not make any profit from the ticket price. The price might be reduced by [sponsorships][sponsorship_page], so make sure to spread the word so all attendees can benefit from cheaper tickets!
 
-Food that respects your dietary preferences will be provided Thursday dinner till Sunday lunch. Water, tea, coffee and refreshments and the accommodation in beautiful rooms in the house itself is included.
+Food that respects your dietary preferences will be provided Thursday dinner through to Sunday lunch. Water, tea, coffee and refreshments and the accommodation in beautiful rooms in the house itself is included.
 
 The venue has amazing grounds to relax and wander in and boast a gym, sauna, steam room, indoor pool and tennis court if you fancy.
 
-The training day is paid for separately (and includes lunch on Thursday).
+The training day is paid for separately. A training day ticket includes dinner, bed and breakfast on Wednesday 9th June, plus lunch on Thursday 10th June.
 
 ### What are the COVID mitigations?
 
@@ -51,16 +51,21 @@ We will have some priority tickets reserved and free for under-indexed groups in
 
 ### How much does it cost?
 
-We sell tickets for the **open space at £675**. This will likely be reduced by [sponsorships][sponsorship_page], which will be equally applied to all tickets. We will give back a rebate for the difference. For reference, in the 2024 edition, the rebate was £125, and in 2025, there was no rebate.
+A limited number of **Early Bird** tickets are available for the first people to book.
 
-The **training day is £375**. There is an option to arrive the Wednesday evening for an extra £110 (accommodation + dinner & breakfast).
+| Ticket | Early Bird | Standard |
+|---|---|---|
+| **Open Space** | £675 | £745 |
+| **Training Day** | £450 | £495 |
+{: .table .table-bordered .w-auto}
+
+The **Open Space** ticket covers dinner, bed and breakfast from Thursday 10th June, the Open Space on Friday 11th and Saturday 12th June, and breakfast and lunch on Sunday 13th June. The price may be reduced by [sponsorships][sponsorship_page].
+
+The **Training Day** ticket covers the training day on Thursday 10th June, including dinner, bed and breakfast on Wednesday 9th June and lunch on Thursday.
 
 Want to **come with your loved ones? Or a friend? Or a colleague?** We also have:
-- a `+1` option to share a room (twin beds available on request): £66 per 24h for accommodation and food for an adult.\
-So, for example, an extra £198 (3 * £66) will cover from the opening of the Open Space Thursday before dinner until Sunday after lunch.\
-Or, another example, an extra £264 (4 * £66) will cover from Wednesday evening before dinner (ahead of the training day) until Sunday after lunch.
-- a `+1` special rate for also attending the Open Space: an additional £175, on top of the £66 per night for accommodation & food.\
-So, for example, a total of £373 for a `+1` arriving Thursday before dinner, leaving Sunday after lunch and attending the open space.
+- a `+1` option to share a room (twin beds available on request), charged per 24h for accommodation and food for an adult: price to be confirmed.
+- a `+1` special rate for also attending the Open Space, on top of the accommodation & food charge: price to be confirmed.
 
 For either of these, book your ticket via the regular registration form, choose "Pay by Invoice" and let us know which combination you are interested in:
 - with/without attending the conference
@@ -72,15 +77,15 @@ For either of these, book your ticket via the regular registration form, choose 
 *Note 2*: If you would prefer keeping the `+1` costs out of your invoice, you can also let us know they are coming but pay the extras directly with the venue.
 
 For people with children, there are a few family rooms at the venue that accommodate up to 2 adults and 2 children (though they are not reserved for us: book early!). They incur extra charges that you'll settle directly with the venue:
-- For accommodation: £20 per night
-- For food:
-  - Under 5s: Free
-  - 6 – 11 Years: £33 per person per day
-  - 12+ Years: £66 per person per day (includes young adults)
+- For accommodation: price per night to be confirmed
+- For food (prices to be confirmed):
+  - Under 5s
+  - 6 – 11 Years
+  - 12+ Years (includes young adults)
 
 Process to book these family rooms:
 1. [Let us know][contact] you're interested in one (and how many children/adults) so we confirm availability with the venue
-1. Buy your ticket via the regular registration form, below - we'll upgrade to a family room properly with the venue
+1. Buy your ticket via the regular registration form - we'll upgrade to a family room properly with the venue
 1. When arriving at the conference, settle the extra charges with the venue
 
 <br>
@@ -88,11 +93,9 @@ Process to book these family rooms:
 
 ### I want to buy my ticket!
 
-Great! Scroll down and click on the embedded "Buy a ticket" button.
+Great! Tickets for SoCraTes UK {{ site.event_details.year }} will go on sale soon. [Join our mailing list](/index.html#tickets) and you'll be the first to hear when they're available.
 
  ⚠️ And just so you know, if you're travelling from outside the UK... The UK introduced in 2025 an Electronic Travel Authorisation (ETA) that applies, amongst other people, to EU citizens. Check [the guidance](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta). We've also made a [wiki page](https://github.com/SoCraTesUK/socrates-uk/wiki/Entering-the-UK-%E2%80%90-ETA) to share experiences applying.
-
-{% include ticket-provider.html %}
 
 <br>
 
